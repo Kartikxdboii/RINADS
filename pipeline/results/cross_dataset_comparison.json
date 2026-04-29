@@ -1,0 +1,94 @@
+{
+  "trained_on": "CIC-IDS2017",
+  "original_results": {
+    "accuracy": 0.9974,
+    "precision": 0.9932,
+    "recall": 0.9914,
+    "f1_score": 0.9923,
+    "roc_auc": 0.9999,
+    "false_positive_rate": 0.0014
+  },
+  "cross_dataset": {
+    "tested_on": "CSE-CIC-IDS2018",
+    "dataset": "CSE-CIC-IDS2018",
+    "total_flows": 50000,
+    "attack_flows": 13043,
+    "normal_flows": 36957,
+    "accuracy": 0.775,
+    "precision": 0.9609,
+    "recall": 0.1431,
+    "f1_score": 0.2492,
+    "roc_auc": 0.7786,
+    "false_positive_rate": 0.0021,
+    "true_positives": 1867,
+    "true_negatives": 36881,
+    "false_positives": 76,
+    "false_negatives": 11176,
+    "per_model_accuracy": {
+      "isolation_forest": 70.22,
+      "lstm": 77.87,
+      "gnn": 76.92,
+      "random_forest": 73.77
+    },
+    "attack_type_breakdown": {
+      "Bot": {
+        "total": 1495,
+        "detected": 0,
+        "detection_rate": 0.0
+      },
+      "DDOS attack-HOIC": {
+        "total": 3773,
+        "detected": 0,
+        "detection_rate": 0.0
+      },
+      "DDOS attack-LOIC-UDP": {
+        "total": 6,
+        "detected": 0,
+        "detection_rate": 0.0
+      },
+      "DoS attacks-GoldenEye": {
+        "total": 229,
+        "detected": 42,
+        "detection_rate": 18.3
+      },
+      "DoS attacks-Hulk": {
+        "total": 2454,
+        "detected": 1,
+        "detection_rate": 0.0
+      },
+      "DoS attacks-SlowHTTPTest": {
+        "total": 761,
+        "detected": 761,
+        "detection_rate": 100.0
+      },
+      "DoS attacks-Slowloris": {
+        "total": 61,
+        "detected": 38,
+        "detection_rate": 62.3
+      },
+      "FTP-BruteForce": {
+        "total": 1004,
+        "detected": 1004,
+        "detection_rate": 100.0
+      },
+      "Infilteration": {
+        "total": 2260,
+        "detected": 21,
+        "detection_rate": 0.9
+      },
+      "SSH-Bruteforce": {
+        "total": 996,
+        "detected": 0,
+        "detection_rate": 0.0
+      }
+    }
+  },
+  "delta": {
+    "accuracy": -22.24,
+    "precision": -3.23,
+    "recall": -84.83,
+    "f1_score": -0.7431,
+    "roc_auc": -0.2213
+  },
+  "timestamp": "2026-04-04 11:37:39"
+}

@@ -1,0 +1,38 @@
+{
+  "train": {
+    "split": "Train",
+    "accuracy": 0.9931,
+    "precision_weighted": 0.9977,
+    "recall_weighted": 0.9931,
+    "f1_weighted": 0.9951,
+    "false_positive_rate": 0.008,
+    "true_positives": 298001,
+    "true_negatives": 1454845,
+    "false_positives": 11694,
+    "false_negatives": 18
+  },
+  "validation": {
+    "split": "Validation",
+    "accuracy": 0.9931,
+    "precision_weighted": 0.9976,
+    "recall_weighted": 0.9931,
+    "f1_weighted": 0.995,
+    "false_positive_rate": 0.0078,
+    "true_positives": 63834,
+    "true_negatives": 311813,
+    "false_positives": 2446,
+    "false_negatives": 27
+  },
+  "test": {
+    "split": "Test",
+    "accuracy": 0.9932,
+    "precision_weighted": 0.9976,
+    "recall_weighted": 0.9932,
+    "f1_weighted": 0.9951,
+    "false_positive_rate": 0.0077,
+    "true_positives": 63843,
+    "true_negatives": 311829,
+    "false_positives": 2430,
+    "false_negatives": 18
+  }
+}

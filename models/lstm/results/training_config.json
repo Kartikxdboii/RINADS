@@ -1,0 +1,14 @@
+{
+  "seq_length": 10,
+  "input_size": 78,
+  "hidden_size": 64,
+  "num_layers": 2,
+  "dropout": 0.3,
+  "use_attention": true,
+  "batch_size": 512,
+  "epochs": 15,
+  "learning_rate": 0.001,
+  "weight_decay": 1e-05,
+  "random_seed": 42,
+  "num_workers": 4
+}

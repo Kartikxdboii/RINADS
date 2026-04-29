@@ -1,0 +1,13 @@
+{
+  "input_size": 78,
+  "hidden_size": 64,
+  "num_heads": 4,
+  "dropout": 0.3,
+  "batch_size": 256,
+  "epochs": 15,
+  "learning_rate": 0.001,
+  "weight_decay": 1e-05,
+  "random_seed": 42,
+  "num_workers": 4,
+  "dest_port_col_idx": 0
+}

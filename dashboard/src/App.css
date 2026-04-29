@@ -1,0 +1,4 @@
+/* App-specific styles (overrides and component-level) */
+.App {
+  min-height: 100vh;
+}

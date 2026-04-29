@@ -1,0 +1,12 @@
+{
+  "accuracy": 0.9974,
+  "precision": 0.9932,
+  "recall": 0.9914,
+  "f1_score": 0.9923,
+  "roc_auc": 0.9999,
+  "false_positive_rate": 0.0014,
+  "true_positives": 8382,
+  "true_negatives": 41488,
+  "false_positives": 57,
+  "false_negatives": 73
+}
