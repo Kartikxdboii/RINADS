@@ -1,9 +1,5 @@
 # RINADS — VIVA Preparation Guide
 
-> **Project:** Recursive Intelligence Network Anomaly Detection System
-> **Student:** Kartik Rajput | B.Tech CSE (Cyber Security) | Chandigarh University
-> **Status:** Week 1 Complete — Environment Setup & Data Pipeline
-
 ---
 
 ## Section 1: Project Overview Questions
